@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "exportedAt": "2026-05-06T04:37:10.782Z",
+  "events": [
+    {
+      "id": 1778041785012,
+      "name": "Cumpeaños Eilyn",
+      "annual": true,
+      "month": 6,
+      "day": 5
+    },
+    {
+      "id": 1778041808983,
+      "name": "Cumpleaños Pablo",
+      "annual": true,
+      "month": 1,
+      "day": 22
+    },
+    {
+      "id": 1778041864973,
+      "name": "Matrimonio",
+      "annual": false,
+      "date": "2023-06-03"
+    },
+    {
+      "id": 1778041917970,
+      "name": "Nacimiento De Victoria",
+      "annual": false,
+      "date": "2023-12-02"
+    }
+  ]
+}
